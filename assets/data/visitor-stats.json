@@ -1,7 +1,7 @@
 {
   "configured": true,
   "site_code": "axntroyuanxd",
-  "total": 268,
+  "total": 270,
   "locations": [
     {
       "code": "HK",
@@ -16,7 +16,7 @@
     {
       "code": "CN",
       "name": "China",
-      "count": 13
+      "count": 15
     },
     {
       "code": "SG",
@@ -89,5 +89,5 @@
       "count": 1
     }
   ],
-  "updated_at": "2026-12-05T11:49:58.804Z"
+  "updated_at": "2026-12-06T11:45:56.880Z"
 }
