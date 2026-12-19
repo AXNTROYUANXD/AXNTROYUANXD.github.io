@@ -1,7 +1,7 @@
 {
   "configured": true,
   "site_code": "axntroyuanxd",
-  "total": 282,
+  "total": 284,
   "locations": [
     {
       "code": "HK",
@@ -49,6 +49,11 @@
       "count": 3
     },
     {
+      "code": "IT",
+      "name": "Italy",
+      "count": 3
+    },
+    {
       "code": "BY",
       "name": "Belarus",
       "count": 1
@@ -74,11 +79,6 @@
       "count": 1
     },
     {
-      "code": "IT",
-      "name": "Italy",
-      "count": 1
-    },
-    {
       "code": "KZ",
       "name": "Kazakhstan",
       "count": 1
@@ -99,5 +99,5 @@
       "count": 1
     }
   ],
-  "updated_at": "2026-12-18T09:28:28.700Z"
+  "updated_at": "2026-12-19T09:05:37.866Z"
 }
