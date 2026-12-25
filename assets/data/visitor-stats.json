@@ -1,17 +1,17 @@
 {
   "configured": true,
   "site_code": "axntroyuanxd",
-  "total": 286,
+  "total": 292,
   "locations": [
     {
       "code": "HK",
       "name": "Hong Kong SAR China",
-      "count": 145
+      "count": 147
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 75
+      "count": 78
     },
     {
       "code": "CN",
@@ -26,7 +26,7 @@
     {
       "code": "JP",
       "name": "Japan",
-      "count": 9
+      "count": 10
     },
     {
       "code": "KR",
@@ -99,5 +99,5 @@
       "count": 1
     }
   ],
-  "updated_at": "2026-12-24T10:12:34.455Z"
+  "updated_at": "2026-12-25T10:21:46.065Z"
 }
