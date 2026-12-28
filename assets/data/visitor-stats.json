@@ -1,7 +1,7 @@
 {
   "configured": true,
   "site_code": "axntroyuanxd",
-  "total": 300,
+  "total": 301,
   "locations": [
     {
       "code": "HK",
@@ -34,13 +34,13 @@
       "count": 6
     },
     {
-      "code": "AU",
-      "name": "Australia",
-      "count": 4
-    },
-    {
       "code": "CA",
       "name": "Canada",
+      "count": 5
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
       "count": 4
     },
     {
@@ -99,5 +99,5 @@
       "count": 1
     }
   ],
-  "updated_at": "2026-12-27T10:09:39.296Z"
+  "updated_at": "2026-12-28T11:16:45.118Z"
 }
